@@ -1,22 +1,3 @@
-Skip to content
- 
-Search or jump to…
-
-Pull requests
-Issues
-Marketplace
-Explore
- @wy666444
-Sign out
-1
-0 77 wy666444/cs-doc
-forked from yuyichao/cs-doc
- Code  Pull requests 0  Projects 0  Wiki  Insights  Settings
-cs-doc/Communication/Net/网络渗透技术/第01章 基础知识/1.2 GDB的基本使用方法/GDB Manual/gdb.html
-27e560d  on 11 Apr 2011
-@yuyichao yuyichao first commit
-     
-Executable File  136 lines (112 sloc)  9.1 KB
 <HTML>
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
 <!-- Created on April, 26  2004 by texi2html 1.64 -->
@@ -152,16 +133,3 @@ using <A HREF="http://www.mathematik.uni-kl.de/~obachman/Texi2html
 
 </BODY>
 </HTML>
-© 2018 GitHub, Inc.
-Terms
-Privacy
-Security
-Status
-Help
-Contact GitHub
-API
-Training
-Shop
-Blog
-About
-Press h to open a hovercard with more details.
